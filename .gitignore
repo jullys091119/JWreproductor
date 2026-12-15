@@ -35,3 +35,16 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+
+.git/
+.expo/
+node_modules/
+
+android/.gradle/
+android/app/build/
+android/build/
+
+# Environment variables
+.env
+.env.*
